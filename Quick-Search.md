@@ -156,9 +156,11 @@ git diff -- HEAD <file/dir>
 
 ```bash
 git stash # stash
+git stash save "stash message" # stash with specified message
 git stash list # show all stashed version
 git stash pop # restore the latest stashed version, then pop out the version
 git shash apply # restore the latest stashed version, without popping out the version
+git stash clear # clear all stashed versions
 ```
 
 2. Restore a specific stashed version.
@@ -166,6 +168,22 @@ git shash apply # restore the latest stashed version, without popping out the ve
 ```bash
 git stash pop stash@{1} # restore the second last stashed version
 git stash apply stash@{1} # restore the second last stashed version
+```
+
+## Fetch vs. Pull
+
+1. Fetch remote branch. **Newly fetched commit is pointed by `FETCH_HEAD`**.
+
+```bash
+git fetch # fetch updates of remote branch binding to current local branch
+git log -p FETCH_HEAD # show fetched commits
+git merge FETCH_HEAD # merge
+```
+
+1. Pull is a faster but simpler way of `fetch+merge`. In most cases, we use `pull` instead of `fetch`.
+
+```bash
+git pull # pull updates from binding remote branch
 ```
 
 ## Rebase
