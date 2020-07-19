@@ -2,9 +2,17 @@
 
 ## Setup
 
+1. Config git.
+
 ```bash
 git config --global user.username "MY_NAME"
 git config --global user.email "MY_NAME@example.com"
+```
+
+2. Config remote for a repo.
+
+```bash
+git remote add origin <git-url> # hereby, we use origin as the name of remote repo
 ```
 
 ## Basic
@@ -15,7 +23,7 @@ git config --global user.email "MY_NAME@example.com"
 git add <file/dir>
 ```
 
-1. Add files or directories from `Staging Area` to `Local Repo`.
+2. Add files or directories from `Staging Area` to `Local Repo`.
 
 ```bash
 git commit -m "COMMIT MESSAGE"
@@ -33,7 +41,14 @@ git status
 git log
 ```
 
-5. Discard changes in `Working Directory`. Note staged changes will not be discard.
+5. Push current local branch to remote.
+
+```bash
+git push -u <remote-name> <local-branch> # run for the first time to bind the upstream
+git push # push according to the binding
+```
+
+6. Discard changes in `Working Directory`. Note staged changes will not be discard.
 
 ```bash
 git checkout -- <file/dir>
@@ -51,7 +66,7 @@ git reset HEAD <file/dir>
 git rm <file/dir>
 ```
 
-8. **[DANGER]** Go back to a certain version by moving the `HEAD` pointer to the corresponding commit.
+1. **[DANGER]** Go to a certain version by moving the `HEAD` pointer to the corresponding commit.
 
 ```bash
 git reset --hard HEAD^ # last version
