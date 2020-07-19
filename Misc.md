@@ -41,7 +41,21 @@ git status
 git log
 ```
 
-5. Push current local branch to remote.
+5. Switch branch.
+
+```bash
+git checkout <branch>
+git checkout -b <new-branch> # create a new branch and switch
+```
+
+6. Merge a certain branch to current branch. **Note that with `fast-forward`, git will simply move the `HEAD` pointer of your current branch to the `HEAD` of another branch.**
+
+```bash
+git merge <another-branch> # merge another branch to current branch.
+git merge --no-ff -m "commit message" <another-branch> # merge disallowing fast-forward 
+```
+
+7. Push current local branch to remote.
 
 ```bash
 git push -u <remote-name> <local-branch> # run for the first time to bind the upstream
@@ -73,12 +87,32 @@ git reset --hard HEAD^ # last version
 git reset --hard HEAD~10 # the 10th last version
 ```
 
+## Branch
+
+1. Show local branches and current branch.
+
+```bash
+git branch
+```
+
+2. Delete local branch.
+
+```bash
+git branch -d <branch>
+```
+
 ## Log
 
 1. Show commit info, and make the output concise.
 
 ```bash
 git log --pretty=oneline
+```
+
+2. Show logs in graph view.
+
+```bash
+git log --graph --pretty=oneline --abbrev-commit
 ```
 
 ## Diff
@@ -94,6 +128,10 @@ git diff <file/dir>
 ```bash
 git diff -- HEAD <file/dir>
 ```
+
+## Stash
+
+TODO
 
 ## Reflog
 
