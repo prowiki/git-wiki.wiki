@@ -150,6 +150,12 @@ git diff <file/dir>
 git diff -- HEAD <file/dir>
 ```
 
+3. Show the difference between staged code and `HEAD`.
+
+```bash
+git diff --staged
+```
+
 ## Stash
 
 1. Stash all uncommitted(including `working directory` and `staging area`) changes. The *stash area* is organized as a **stack**.
