@@ -1,5 +1,19 @@
 # Git Quick Search
 
+- [Git Quick Search](#git-quick-search)
+  * [Setup](#setup)
+  * [Basic](#basic)
+  * [Branch](#branch)
+  * [Log](#log)
+  * [Diff](#diff)
+  * [Stash](#stash)
+  * [Fetch vs. Pull](#fetch-vs-pull)
+  * [Rebase](#rebase)
+  * [Cherry-pick](#cherry-pick)
+  * [Revert](#revert)
+  * [Tag](#tag)
+  * [Reflog](#reflog)
+
 ## Setup
 
 1. Config git.
